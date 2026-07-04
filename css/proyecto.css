@@ -1,0 +1,62 @@
+.galeria{
+    display: flex;
+justify-content: center;
+}
+.fotopq{
+    margin: 10px;
+    width: 400px;
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: 1s;
+    border-radius: 90px;
+
+}
+.fotopq:hover{
+    height: 800px;
+    background-position: right;
+    box-shadow:  10px 10px 5px black;
+}
+.prod1{
+    background-image: url(../img/imagen-2.png);
+    
+}
+.prod2{
+     background-image: url(../img/imagen-3.png);
+}
+.prod3{
+     background-image: url(../img/imagen-4.png);
+}
+
+.fotogr{
+    width: 500px;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+.descripcion_prod{
+position: fixed;
+top:0 ;
+left: 0;
+width: 100%;
+display: flex;
+justify-content: center;
+display: none;
+background-color: rgba(0, 0, 0, 0.785)
+
+}
+.desc_textos{
+    width: 200px;
+}
+#perro1:target{
+display: flex;
+}
+#perro2:target{
+display: flex;
+}
+#perro3:target{
+display: flex;
+}
